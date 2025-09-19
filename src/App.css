@@ -1,0 +1,6 @@
+body {
+  /* Red and Green mixed gradient */
+  background: linear-gradient(to right, #FF4136, #2ECC40);
+  min-height: 100vh;
+  margin: 0;
+}
